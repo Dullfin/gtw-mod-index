@@ -142,6 +142,16 @@
       "description": "Multiplayer over Steam Networking for The Corporate Ladder, Doinkler Portfolio and Doinkler Special.",
       "nexus": { "modId": 16 },
       "tags": [ "multiplayer" ]
+    },
+    {
+      "id": "com.palmblom.skiploadtimers",
+      "name": "SkipLoadTimers",
+      "author": "FinnLop",
+      "description": "Removes the fixed countdowns from the loading screen, making restarting about twice as fast on average.",
+      "repo": "Elwilo3/SkipLoadTimers",
+      "asset": "SkipLoadTimers.dll",
+      "loader": "bepinex",
+      "tags": [ "speedrun", "performance" ]
     }
   ]
 }
