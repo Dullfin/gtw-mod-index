@@ -22,6 +22,16 @@
       "tags": [ "ui", "counter" ]
     },
     {
+      "id": "com.Dullfin.SpeedrunTools",
+      "name": "Speedrun Tools",
+      "author": "Dullfin",
+      "description": "Speedrun overlays: FPS display and switcher, input viewer, grab, podcast and attempt counters, and best split times saved automatically. Everything is movable, with profiles, OBS files and full controller support. F1 or hold Select opens the menu.",
+      "repo": "Dullfin/gtw-speedrun-tools",
+      "asset": "SpeedrunTools-*.zip",
+      "loader": "bepinex",
+      "tags": [ "speedrun", "ui", "tools" ]
+    },
+    {
       "id": "mxous.PodcastRandomizer",
       "name": "Podcast Randomizer",
       "author": "mxous",
