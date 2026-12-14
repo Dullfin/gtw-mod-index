@@ -32,6 +32,16 @@
       "tags": [ "speedrun", "ui", "tools" ]
     },
     {
+      "id": "com.Dullfin.PracticeMod",
+      "name": "Practice Mod",
+      "author": "Dullfin",
+      "description": "Speedrun practice: checkpoints in folders, segment practice with a ghost of your best, rewind, noclip, slow motion, physics changes, trail and line prediction, live game values and a climb helper. A rewrite of the original Practice Mod that brings over its checkpoints and binds; install only one. Tab opens the menu.",
+      "repo": "Dullfin/Practice-Mod",
+      "asset": "PracticeMod-*.zip",
+      "loader": "bepinex",
+      "tags": [ "speedrun", "practice", "tools" ]
+    },
+    {
       "id": "mxous.PodcastRandomizer",
       "name": "Podcast Randomizer",
       "author": "mxous",
