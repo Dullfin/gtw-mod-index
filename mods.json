@@ -32,6 +32,16 @@
       "tags": [ "speedrun", "practice", "tools" ]
     },
     {
+      "id": "com.Dullfin.CharacterCustomizer",
+      "name": "Character Customizer",
+      "author": "Dullfin",
+      "description": "Recolour your character, hide parts of it, or replace the parts or the whole character with your own .glb, .vrm or .obj models. Draw your own skin image, and share outfits as one file. Only the look changes, never physics or saves. F3 opens the menu.",
+      "repo": "Dullfin/gtw-character-customizer",
+      "asset": "CharacterCustomizer-*.zip",
+      "loader": "bepinex",
+      "tags": [ "cosmetic", "tools" ]
+    },
+    {
       "id": "mxous.PodcastRandomizer",
       "name": "Podcast Randomizer",
       "author": "mxous",
