@@ -117,6 +117,16 @@
       "asset": "SkipLoadTimers.dll",
       "loader": "bepinex",
       "tags": [ "speedrun", "performance" ]
+    },
+    {
+      "id": "com.palmblom.stackedvoicelines",
+      "name": "Stacked Voice Lines",
+      "author": "FinnLop",
+      "description": "Lets narrator and voice-over lines stack infinitely, playing on top of each other.",
+      "repo": "Elwilo3/GTW-Stacked-voice-lines",
+      "asset": "StackedVoiceLinesMod.dll",
+      "loader": "bepinex",
+      "tags": [ "chaos" ]
     }
   ]
 }
